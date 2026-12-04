@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+<!--    <bean id ="paymentService" class="in.strikes.payment.PaymentService">-->
+<!--             <constructor-arg  name="type" value="UPI"/>-->
+<!--             <constructor-arg  name="reCount" value="5"/>-->
+<!--                     </bean>-->
+<!--       <bean id="orderService" class="in.strikes.OrderService">-->
+<!--           <property name="PaymentServiceBean"  ref="paymentService"/>-->
+<!--       </bean>-->
+<!--&lt;!&ndash;    <bean id ="orderService"&ndash;&gt;-->
+<!--          class="in.strikes.OrderService">-->
+<!--             <constructor-arg ref="paymentService"/>-->
+<!--    </bean>-->
+
+<!--<bean id="cardPaymentService" class="in.strikes.payment.CardPaymentService"/>-->
+
+<!--     <bean  id="upiPaymentService" class="in.strikes.payment.UPIPaymentService"/>-->
+<!--     <bean id="orderService" class="in.strikes.OrderService">-->
+<!--          <constructor-arg ref="cardPaymentService"/>-->
+<!--</bean>-->
+    <bean id="userService"
+          class="in.strikes.UserService"
+          init-method="init"
+          destroy-method="cleanUp"/>
+
+    </beans>

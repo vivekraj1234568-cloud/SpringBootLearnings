@@ -1,0 +1,16 @@
+package com.example.SpringBootCoreDemo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SpringBootCoreDemoApplication {
+
+	public static void main(String[] args) {
+
+        SpringApplication.run(SpringBootCoreDemoApplication.class, args);
+        OrderService orderService=context.getBean(OrderService.class);
+         orderService.palcedOrder();
+	}
+
+}
